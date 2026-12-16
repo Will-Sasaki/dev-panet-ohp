@@ -1,0 +1,6 @@
+<?php
+$autoLocationDisableFlag = true;
+$inPreparationOpen = true;
+include_once( "/drd/_com/webstart.php" );
+include( "/drd/_temp/_com/api/nbmn_schedule.php" );
+?>
